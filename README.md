@@ -15,3 +15,4 @@ If you are developing a production application, we recommend using TypeScript wi
 "# jenkins-crudforntend" 
 "# jenkins-crudforntend" 
 "# Jenkins-crudforntnd" 
+"# jenkins-crudfrontend" 
